@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Pundit",
+    "slug": "pundit",
+    "version": "0.1.0",
+    "scheme": "pundit",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#16181D",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.pundit.app"
+    },
+    "android": {
+      "package": "ai.pundit.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#16181D"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "baseUrl": "/app"
+    }
+  }
+}

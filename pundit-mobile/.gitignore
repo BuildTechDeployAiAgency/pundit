@@ -1,0 +1,21 @@
+# deps
+node_modules/
+
+# expo
+.expo/
+dist/
+web-build/
+*.orig.*
+
+# env / secrets — never commit
+.env
+.env.*
+!.env.example
+
+# supabase local state (keep migrations + config.toml)
+supabase/.temp/
+supabase/.branches/
+
+# misc
+*.log
+.DS_Store
